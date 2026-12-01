@@ -1,1 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Стихи — Содержание | Рамо Бин Ях</title>
+  <style>
+    :root {
+      --bg-color: #fcfbf9;
+      --text-color: #2c2c2c;
+      --accent-color: #8b5a2b;
+      --card-bg: #ffffff;
+      --border-color: #e0dad3;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      height: 100%;
+    }
+
+    body {
+      font-family: 'Georgia', serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      line-height: 1.8;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* Шапка и навигация */
+    header {
+      padding: 30px 20px;
+      border-bottom: 1px solid var(--border-color);
+      background: #ffffff;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0 0 10px 0;
+      font-size: 2em;
+      font-weight: normal;
+      color: var(--accent-color);
+    }
+
+    header .author-name {
+      font-size: 1.1em;
+      color: #666666;
+      margin-bottom: 15px;
+      font-style: italic;
+    }
+
+    nav a {
+      color: var(--accent-color);
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 1em;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Основной блок с содержанием */
+    main {
+      flex: 1 0 auto;
+      padding: 20px;
+    }
+
+    .classic-toc {
+      max-width: 720px;
+      margin: 30px auto 50px;
+      padding: 45px 55px;
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.02);
+      border-radius: 6px;
+    }
+
+    .classic-toc h2 {
+      text-align: center;
+      font-weight: normal;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 1.4rem;
+      color: var(--accent-color);
+      margin-bottom: 35px;
+    }
+
+    .classic-list {
+      list-style: none;
+    }
+
+    .classic-item {
+      margin-bottom: 18px;
+    }
+
+    .classic-link {
+      display: flex;
+      align-items: baseline;
+      text-decoration: none;
+      color: var(--text-color);
+      transition: color 0.2s ease, transform 0.2s ease;
+    }
+
+    .classic-link:hover {
+      color: var(--accent-color);
+      transform: translateX(5px);
+    }
+
+    .classic-title {
+      font-size: 1.15rem;
+    }
+
+    .classic-dots {
+      flex: 1;
+      border-bottom: 1px dotted #c5bdb4;
+      margin: 0 12px;
+    }
+
+    .classic-meta {
+      font-size: 0.9rem;
+      color: #888888;
+      font-style: italic;
+    }
+
+    /* Футер без коричневой полосы */
+    footer {
+      flex-shrink: 0;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 0.9em;
+      color: #888888;
+      border-top: 1px solid var(--border-color);
+      background: #ffffff;
+      margin-top: 40px;
+    }
+
+    footer p {
+      margin-bottom: 6px;
+    }
+
+    .footer-note {
+      font-size: 0.85em;
+      color: #888888;
+      font-style: italic;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.7em;
+      }
+      nav a {
+        margin: 0 10px;
+      }
+      .classic-toc {
+        padding: 30px 20px;
+      }
+      .classic-title {
+        font-size: 1.05rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Линии горизонта</h1>
+    <div class="author-name">Рамо Бин Ях</div>
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="stihi.html">Стихи</a>
+      <a href="audio.html">Аудиостихи</a>
+      <a href="podderzhat-avtora.html">Поддержать автора</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="classic-toc">
+      <h2>Содержание</h2>
+      <ul class="classic-list">
+        <li class="classic-item">
+          <a href="traveler.html" class="classic-link">
+            <span class="classic-title">Путешественница</span>
+            <span class="classic-dots"></span>
+            <span class="classic-meta">2026</span>
+          </a>
+        </li>
+        <li class="classic-item">
+          <a href="stih-1.html" class="classic-link">
+            <span class="classic-title">«Изранена душа поэта...»</span>
+            <span class="classic-dots"></span>
+            <span class="classic-meta">2026</span>
+          </a>
+        </li>
+        <li class="classic-item">
+          <a href="stih-2.html" class="classic-link">
+            <span class="classic-title">Современники меня не оценят</span>
+            <span class="classic-dots"></span>
+            <span class="classic-meta">2026</span>
+          </a>
+        </li>
+        <li class="classic-item">
+          <a href="stih-3.html" class="classic-link">
+            <span class="classic-title">В углу стоит моя гитара</span>
+            <span class="classic-dots"></span>
+            <span class="classic-meta">2026</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Рамо Бин Ях. Все права защищены.</p>
+    <span class="footer-note">Копирование текстов допускается только с указанием автора</span>
+  </footer>
+
+</body>
+</html>
 
